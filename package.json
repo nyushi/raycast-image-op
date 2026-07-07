@@ -1,0 +1,41 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "raycast-image-op",
+  "title": "Image Handoff",
+  "description": "Copy the path of the most recently modified image in a configured directory.",
+  "icon": "extension-icon.png",
+  "author": "yushi",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "image-handoff",
+      "title": "Image Handoff",
+      "description": "Copy the newest image path from a configured directory.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "imageDirectory",
+          "title": "Image Directory",
+          "description": "Directory to scan for images.",
+          "type": "textfield",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "ray publish"
+  },
+  "dependencies": {
+    "@raycast/api": "^1.99.4"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}
